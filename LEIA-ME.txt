@@ -1,0 +1,26 @@
+JUJUTSU ECLIPSE
+Duelo de feiticeiros
+
+Extraia a pasta toda e abra index.html em um navegador atualizado. Mantenha a pasta assets ao lado de index.html. A edição avulsa Jujutsu-Eclipse.html também funciona sozinha e inclui todos os recursos. A música começa após o primeiro toque ou comando. O volume e as opções gráficas ficam na engrenagem.
+
+COMO VENCER
+Ganhe dois rounds. Se os 90 segundos terminarem, vence quem tiver mais vida. O duelo sorteia um rival. No torneio, enfrente os outros dois lutadores em sequência. No treino, o oponente fica parado, os golpes recarregam mais rápido e sua energia é ilimitada. Em 2 jogadores, escolha J1, clique em Rival e selecione J2 no mesmo computador.
+
+CONTROLES
+J1 usa A e D para andar, W para pular e S para defender. Toque duas vezes na direção para esquivar. Defenda no instante do impacto para aparar. Segure J perto do adversário para um combo de três ataques.
+K e L usam as técnicas de cada lutador. U usa o especial por 50 de energia e I libera o poder máximo por 100. O número acima do botão indica o custo quando falta energia ou os segundos de recarga.
+J2 usa as setas para andar, pular e defender. As teclas 1, 2, 3, 4 e 5 correspondem a J, K, L, U e I. Esc ou P pausa. R reinicia o treino.
+No celular, use os botões na tela. Na horizontal, a arena ocupa mais espaço.
+
+GOLPES
+Sukuna pode abrir com Desmantelar, encurtar a distância com Clivar e disparar a Flecha de fogo. O Santuário Malevolente atinge o rival com sucessivos cortes.
+Nobara crava até três pregos com K. Escolha entre detonar as marcas com Grampo de Cabelo ou aumentar o dano da Ressonância. Sem marcas, L deixa uma armadilha no chão. A Ressonância máxima combina chuva de pregos e boneca de palha.
+Gojo puxa com Azul e repele com Vermelho. Sua defesa ativa o Infinito. Use Roxo para causar dano à distância ou Vazio Infinito para paralisar o adversário e emendar um combo.
+
+GRÁFICOS
+Os oito controles da engrenagem ligam e desligam as camadas de renderização 2D. Os três primeiros afetam a textura, o relevo e o reflexo do piso. Para reduzir o custo gráfico, experimente desligar bloom e motion blur. As preferências ficam no navegador quando o armazenamento local está disponível.
+
+ARQUIVOS DO PROJETO
+index.html contém a estrutura da tela. ui.css define o layout. main.js cuida dos menus, do som e das opções. combat.js executa a luta, os controles e a inteligência dos adversários. render.js desenha a arena, as animações e os efeitos. poses.js define os recortes dos 36 quadros. As licenças das fontes Inter e Barlow Condensed estão em assets.
+
+Jogo de fã em 2D, com ilustrações adaptadas das referências fornecidas e trilha instrumental original. As técnicas foram adaptadas às regras de combate do jogo.
